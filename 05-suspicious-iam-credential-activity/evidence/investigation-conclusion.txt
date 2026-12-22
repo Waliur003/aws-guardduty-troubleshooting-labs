@@ -1,0 +1,30 @@
+Incident: INC-GD-005
+Scenario: Suspicious IAM Credential Activity
+
+Finding:
+UnauthorizedAccess:IAMUser/MaliciousIPCaller
+
+Classification:
+AWS-generated synthetic sample finding.
+
+Investigation:
+Analyzed IAM identity metadata, access key identifier,
+API operation, source IP information, severity, and
+finding timeline.
+
+Reviewed available CloudTrail administrative records
+and practiced suspicious API sequence analysis with
+a separate synthetic dataset.
+
+Assessment:
+No actual IAM credential compromise was established.
+
+Recommended Production Response:
+Verify affected identity and activity, preserve evidence,
+assess access scope, and apply authorized credential
+containment when justified.
+
+Lab Outcome:
+Investigation documented.
+No real credentials modified.
+GuardDuty monitoring preserved.
