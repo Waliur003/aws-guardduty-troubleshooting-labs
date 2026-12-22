@@ -1,0 +1,8 @@
+{
+  "evidenceType": "SIMULATED_EXAMPLE",
+  "instanceCompromiseConfirmed": false,
+  "inboundExposure": "Not established",
+  "outboundExposure": "Hypothetically unrestricted",
+  "securityConcern": "A compromised workload could send outbound traffic",
+  "recommendedAction": "Review actual security group, routing and egress requirements"
+}
