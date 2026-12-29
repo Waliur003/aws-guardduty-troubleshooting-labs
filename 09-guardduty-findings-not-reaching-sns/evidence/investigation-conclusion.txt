@@ -1,0 +1,31 @@
+Incident: INC-GD-009
+Scenario: GuardDuty Findings Not Reaching SNS
+
+Fault:
+SNS topic missing EventBridge publish permission.
+
+Investigation:
+Verified GuardDuty detector health.
+Created EventBridge rule with correct event pattern.
+Created dedicated SNS topic.
+Attached SNS as EventBridge target.
+Inspected SNS resource-based policy.
+Reviewed EventBridge and SNS metrics.
+Validated subscription behavior.
+
+Root Cause:
+Topic policy did not explicitly authorize
+events.amazonaws.com to perform sns:Publish.
+
+Remediation:
+Added the required publish permission
+to the lab SNS topic policy.
+
+Verification:
+Confirmed rule pattern and policy configuration.
+Checked publication metrics and optional subscriber delivery.
+Actual end-to-end delivery requires positive evidence.
+
+Cleanup:
+Remove only lab-created resources.
+Preserve the existing GuardDuty detector.
